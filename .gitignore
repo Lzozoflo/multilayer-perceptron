@@ -1,0 +1,16 @@
+*.log
+*.env*
+*secret*
+node_modules/
+build/
+dist/
+*out*
+
+.venv
+__pycache__
+*.subject.pdf
+*.csv
+uv.lock
+
+!dataset_test.csv
+!dataset_train.csv
